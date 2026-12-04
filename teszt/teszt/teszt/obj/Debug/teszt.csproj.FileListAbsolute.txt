@@ -1,0 +1,7 @@
+C:\Users\szumega.vilmos\Desktop\teszt\teszt\teszt\bin\Debug\teszt.exe.config
+C:\Users\szumega.vilmos\Desktop\teszt\teszt\teszt\bin\Debug\teszt.exe
+C:\Users\szumega.vilmos\Desktop\teszt\teszt\teszt\bin\Debug\teszt.pdb
+C:\Users\szumega.vilmos\Desktop\teszt\teszt\teszt\obj\Debug\teszt.csproj.AssemblyReference.cache
+C:\Users\szumega.vilmos\Desktop\teszt\teszt\teszt\obj\Debug\teszt.csproj.CoreCompileInputs.cache
+C:\Users\szumega.vilmos\Desktop\teszt\teszt\teszt\obj\Debug\teszt.exe
+C:\Users\szumega.vilmos\Desktop\teszt\teszt\teszt\obj\Debug\teszt.pdb
